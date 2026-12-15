@@ -39,7 +39,7 @@
 
 ### DevOps & Tools
 <p align="left" style="pointer-events: none;">
-  <img src="https://skillicons.dev/icons?i=docker,nginx,git,sqlite,cloudflare,powershell,vscode,visualstudio" />
+  <img src="https://skillicons.dev/icons?i=docker,nginx,git,sqlite,postgres,cloudflare,powershell,vscode,visualstudio" />
 </p>
 
 ## GitHub Stats
